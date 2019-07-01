@@ -3,6 +3,8 @@
 
 ALSO NEEDS TO BE EDITED DOWN
 
+_Original source [stackoverflow.com @Nigel Heffernan](https://stackoverflow.com/posts/4338028)_
+
 ***
 
 Late to the game here (mwolfe02 answered this a year ago!) but the issue is still real, there are alternative approaches worth investigating, and StackOverflow is the place to find them: so here's my own answer...
