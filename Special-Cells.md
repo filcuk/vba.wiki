@@ -1,4 +1,5 @@
 ### .SpecialCells()
+_Original source [excelmatters.com](http://excelmatters.com/2015/06/02/super-secret-specialcells/)_
 
 First of all, be aware that **if the input is range of 1 cell, the function considers UsedRange instead!**
 This does not apply to types 5, 6, 9 or 10 (more on that below).
@@ -37,3 +38,8 @@ Argument 2: Value (Optional)
 | xlTextValues | 2       |
 | xlLogical    | 4       |
 | xlErrors     | 16      |
+
+
+
+
+***
