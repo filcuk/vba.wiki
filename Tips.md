@@ -15,3 +15,7 @@
 `ActiveWindow.RangeSelection`
 - How is this different from ActiveSheet.Selection?
 > Glad you asked. This returns selected range **even** if an object (such as graphic) is selected.
+
+### UDF param tooltip
+- You can press `CTRL+SHIFT+A` to show all parameter vars
+- You can find and edit properties of your UDF in the VBA IDE object browser
